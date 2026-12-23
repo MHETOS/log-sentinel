@@ -1,0 +1,11 @@
+Dec 23 02:10:00 server sshd[1200]: Failed password for invalid user admin from 203.0.113.10 port 51230 ssh2
+Dec 23 02:10:20 server sshd[1201]: Failed password for root from 203.0.113.10 port 51231 ssh2
+Dec 23 02:10:40 server sshd[1202]: Failed password for ubuntu from 203.0.113.10 port 51232 ssh2
+Dec 23 02:11:00 server sshd[1203]: Failed password for invalid user admin from 203.0.113.10 port 51233 ssh2
+Dec 23 02:11:20 server sshd[1204]: Failed password for invalid user test from 203.0.113.10 port 51234 ssh2
+Dec 23 02:11:40 server sshd[1205]: Failed password for root from 203.0.113.10 port 51235 ssh2
+Dec 23 02:12:00 server sshd[1206]: Failed password for invalid user admin from 203.0.113.10 port 51236 ssh2
+Dec 23 02:12:20 server sshd[1207]: Failed password for invalid user oracle from 203.0.113.10 port 51237 ssh2
+Dec 23 02:20:11 server sshd[1310]: Accepted password for amine from 198.51.100.7 port 51240 ssh2
+Dec 23 02:25:03 server sshd[1320]: Failed password for amine from 198.51.100.7 port 51244 ssh2
+Dec 23 03:01:44 server CRON[1400]: (root) CMD (run-parts /etc/cron.hourly)
